@@ -1,0 +1,8 @@
+{
+  "name": "Chávez Inflación Arcade",
+  "description": "Juego arcade retro pixel-art estilo endless runner ambientado en Venezuela donde la velocidad aumenta mientras sube el dólar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
